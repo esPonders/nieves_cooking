@@ -12,8 +12,8 @@ meta = {
 orientaciones = {
     'Cocido': {
         'cantidades': ['400 g de garbanzos secos', '1 hueso de jamón', '100 g de jamón', '250 g de espinazo fresco', '300 g de costillar', '150 g de tocino', '2 patatas medianas', 'Unas hebras de azafrán', 'Sal al gusto'],
-        'preparacion': '15 min', 'coccion': '25–35 min a presión, más las patatas', 'remojo': '8–12 h, si los garbanzos son secos',
-        'nota': 'Tiempo orientativo desde que la olla alcanza la presión; no incluye el tiempo de despresurización ni la cocción de las patatas. Sigue el manual de tu olla y comprueba que garbanzos, carnes y patatas estén tiernos.'
+        'preparacion': '15 min', 'coccion': '30–40 min a presión, más las patatas', 'remojo': '8–12 h, si los garbanzos son secos',
+        'nota': 'Tiempo orientativo para garbanzos remojados, contado desde que la olla alcanza la presión; varía según la olla y la legumbre. No incluye la despresurización ni la cocción de las patatas. Sigue el manual de tu olla y comprueba que garbanzos, carnes y patatas estén tiernos; si hace falta, continúa la cocción.'
     },
     'Lentejas': {
         'cantidades': ['320 g de lentejas secas', '1 hueso de jamón', '100 g de jamón serrano', '1 morcilla', '1 tomate', '1 hoja de laurel', '1 cebolla', '1 pimiento morrón', 'Unas ramas de perejil', 'Unas hebras de azafrán', '2 dientes de ajo', 'Sal al gusto'],
@@ -27,8 +27,8 @@ orientaciones = {
     },
     'Potaje': {
         'cantidades': ['400 g de judías o habichuelas secas', '2 patatas medianas', '200 g de tocino magro', '1 chorizo', '1 morcilla de cebolla', '1 hoja de laurel', '2 cucharadas de aceite', '1 cebolla', '1 pimiento morrón', '2 dientes de ajo', 'Unas ramas de perejil', 'Unas hebras de azafrán', 'Sal al gusto'],
-        'preparacion': '15 min', 'coccion': 'Unos 30 min a presión, más las patatas', 'remojo': '6–12 h',
-        'nota': 'Cambia el agua del remojo. El tiempo a presión es orientativo y se cuenta desde que la olla alcanza la presión; no incluye la despresurización ni la cocción de las patatas. Sigue el manual de tu olla y comprueba que las judías estén bien cocidas y tiernas.'
+        'preparacion': '15 min', 'coccion': '25–30 min a presión, más las patatas', 'remojo': '6–12 h',
+        'nota': 'Cambia el agua del remojo. El tiempo a presión es orientativo y se cuenta desde que la olla alcanza la presión; varía según la olla y las judías. No incluye la despresurización ni la cocción de las patatas. Sigue el manual de tu olla y comprueba que las judías estén bien cocidas y tiernas; si hace falta, continúa la cocción.'
     },
 }
 recipes = []

@@ -21,9 +21,9 @@ window.RECETAS = [
       "Con el caldo se pueden preparar fideos."
     ],
     "preparation": "15 min",
-    "cooking": "25–35 min a presión, más las patatas",
+    "cooking": "30–40 min a presión, más las patatas",
     "soaking": "8–12 h, si los garbanzos son secos",
-    "note": "Tiempo orientativo desde que la olla alcanza la presión; no incluye el tiempo de despresurización ni la cocción de las patatas. Sigue el manual de tu olla y comprueba que garbanzos, carnes y patatas estén tiernos."
+    "note": "Tiempo orientativo para garbanzos remojados, contado desde que la olla alcanza la presión; varía según la olla y la legumbre. No incluye la despresurización ni la cocción de las patatas. Sigue el manual de tu olla y comprueba que garbanzos, carnes y patatas estén tiernos; si hace falta, continúa la cocción."
   },
   {
     "title": "Lentejas",
@@ -112,8 +112,8 @@ window.RECETAS = [
       "Cuando las patatas estén casi listas, incorpora el majao, el chorizo y la morcilla. Deja que den un hervor, sin cocer demasiado la morcilla para que no se deshaga."
     ],
     "preparation": "15 min",
-    "cooking": "Unos 30 min a presión, más las patatas",
+    "cooking": "25–30 min a presión, más las patatas",
     "soaking": "6–12 h",
-    "note": "Cambia el agua del remojo. El tiempo a presión es orientativo y se cuenta desde que la olla alcanza la presión; no incluye la despresurización ni la cocción de las patatas. Sigue el manual de tu olla y comprueba que las judías estén bien cocidas y tiernas."
+    "note": "Cambia el agua del remojo. El tiempo a presión es orientativo y se cuenta desde que la olla alcanza la presión; varía según la olla y las judías. No incluye la despresurización ni la cocción de las patatas. Sigue el manual de tu olla y comprueba que las judías estén bien cocidas y tiernas; si hace falta, continúa la cocción."
   }
 ];
