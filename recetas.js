@@ -57,7 +57,7 @@ window.RECETAS = [
     "note": "La cocción incluye aproximadamente 30 minutos para el hueso; el tiempo restante depende de la variedad y la olla. Añade la morcilla cinco minutos antes del final."
   },
   {
-    "title": "Gachas de pito",
+    "title": "Gachas de pitos",
     "description": "Harina de almortas, pimentón y una sartén para compartir.",
     "image": "https://imag.bonviveur.es/articulos/gachas-manchegas.jpg",
     "source": "https://www.bonviveur.es/gastroteca/las-gachas-logotipo-de-la-mancha",

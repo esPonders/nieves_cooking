@@ -5,7 +5,7 @@ root = Path(__file__).resolve().parent.parent
 meta = {
     'Cocido': ('Un caldo de los de siempre, con garbanzos y toda la sustancia.', 'https://static.itdg.com.br/images/1200-630/8b224e6cb305aa2d146148601c041476/231641-original.jpg', 'https://www.tudogostoso.com.br/receita/180966-garbanzo-cozido-espanhol.html'),
     'Lentejas': ('Con su majao, jamón y morcilla añadida al final.', 'https://static.independent.co.uk/s3fs-public/thumbnails/image/2010/02/17/18/322985.jpg?width=1200', 'https://www.independent.co.uk/life-style/food-and-drink/recipes/lentils-with-morcilla-1902593.html'),
-    'Gachas de pito': ('Harina de almortas, pimentón y una sartén para compartir.', 'https://imag.bonviveur.es/articulos/gachas-manchegas.jpg', 'https://www.bonviveur.es/gastroteca/las-gachas-logotipo-de-la-mancha'),
+    'Gachas de pitos': ('Harina de almortas, pimentón y una sartén para compartir.', 'https://imag.bonviveur.es/articulos/gachas-manchegas.jpg', 'https://www.bonviveur.es/gastroteca/las-gachas-logotipo-de-la-mancha'),
     'Potaje': ('Habichuelas, patatas y un buen majao hecho con calma.', 'https://www.restaurantlamarina.com/webfiles/lamarina/gastronomia/38/0.webp', 'https://www.restaurantlamarina.com/'),
 }
 # Cantidades orientativas para cuatro personas; los pasos originales se conservan.
@@ -20,7 +20,7 @@ orientaciones = {
         'preparacion': '15 min', 'coccion': '1 h 15 min–1 h 45 min en olla convencional', 'remojo': 'Según la variedad de lenteja',
         'nota': 'La cocción incluye aproximadamente 30 minutos para el hueso; el tiempo restante depende de la variedad y la olla. Añade la morcilla cinco minutos antes del final.'
     },
-    'Gachas de pito': {
+    'Gachas de pitos': {
         'cantidades': ['4 dientes de ajo', '1 guindilla (opcional)', '2 chorizos', '200 g de torreznos', '4 cucharadas de aceite de oliva', 'Sal al gusto', '100 g de harina de almortas', '1 cucharadita de pimentón de la Vera', '500–600 ml de agua, aproximadamente'],
         'preparacion': '10 min', 'coccion': '20–30 min aproximadamente', 'remojo': 'No necesita',
         'nota': 'El agua es una cantidad inicial orientativa: ajústala a la textura ligeramente cremosa que se busca. El consumo de almortas debe ser esporádico, según la AESAN.'

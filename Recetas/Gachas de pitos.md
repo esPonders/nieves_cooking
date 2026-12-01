@@ -1,4 +1,4 @@
-# Gachas de pito
+# Gachas de pitos
 
 ## Ingredientes
 
