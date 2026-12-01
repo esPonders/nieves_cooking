@@ -34,3 +34,14 @@
 .card-tag{color:#283c31}.eyebrow,.card-kicker,.recipe-meta strong{color:#9e3f20}
 a:focus-visible,button:focus-visible{outline:3px solid #9e3f20;outline-offset:4px}#dialog-title:focus{outline:none}
 @media(max-width:600px){.topbar nav{gap:12px}.topbar nav a{font-size:.95rem}.card-tag,.card-kicker{font-size:.75rem}.recipe-heading{font-size:clamp(2.5rem,10vw,3.5rem)}}
+/* Escala de lectura para escritorio y tamaños mínimos en el resto de pantallas. */
+body{font-size:1.125rem;line-height:1.55}
+.topbar nav a{font-size:1.125rem}.brand{font-size:.875rem}.brand strong{font-size:1rem}
+.button,.text-link{font-size:1rem;line-height:1.4}.button{padding:1rem 1.4rem}
+.intro{font-size:1.25rem;max-width:28rem}.story-copy{font-size:1.125rem;max-width:34rem}
+.hero-note,.ribbon,footer span{font-size:.875rem;line-height:1.5}.hero-note strong{font-size:1.1rem}
+.card p,.card-link,.section-heading>p,.recipe-meta span,.estimate,.recipe-note,.recipe-body li{font-size:1.0625rem}
+.photo-note,.source-line,.place-hero-photo figcaption,.feature-photo figcaption,.tradition-photo figcaption,.landscape-photo figcaption,.credit,footer p{font-size:.9375rem}
+@media (min-width:1000px){.topbar nav a{font-size:1.25rem}.intro,.story-copy{font-size:1.25rem}.button,.text-link{font-size:1.125rem}.section-heading>p,.recipe-body li{font-size:1.125rem}}
+@media (max-width:600px){.topbar nav{gap:10px}.topbar nav a{font-size:1rem}.brand{font-size:.7rem}.brand strong{font-size:.85rem}.intro,.story-copy{font-size:1.125rem}.ribbon{font-size:.8rem}}
+@media (max-width:360px){.topbar{height:auto;min-height:75px;flex-wrap:wrap;gap:8px;padding:12px 5%}.topbar nav{gap:12px}.topbar nav a{font-size:.875rem}.hero-copy{padding-top:48px}h1{font-size:clamp(2.8rem,13vw,4rem)}}
