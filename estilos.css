@@ -49,3 +49,16 @@ body{font-size:1.125rem;line-height:1.55}
 
 /* La fotografía de cada receta conserva sus proporciones originales. */
 .recipe-page .dialog-hero{align-items:center}.recipe-page .dialog-hero img{width:100%;height:auto;max-height:none;object-fit:contain;display:block}@media(max-width:600px){.recipe-page .dialog-hero img{height:auto;max-height:none}}
+
+/* Impresión clara de la receta, sin elementos de navegación ni fondos. */
+@media print {
+  body:has(.recipe-page){background:white;color:black;font-size:11pt;line-height:1.45}
+  body:has(.recipe-page) .topbar,body:has(.recipe-page) footer,.recipe-page .recipe-back,.recipe-page .dialog-hero img,.recipe-page .eyebrow,.recipe-page .credit{display:none}
+  .recipe-page{padding:0}.recipe-shell{max-width:none}.recipe-page #recipe-content,.recipe-page .dialog-hero,.recipe-page .recipe-meta{background:white;color:black}
+  .recipe-page .dialog-hero{display:block}.recipe-page .dialog-hero>div{padding:0}.recipe-page .recipe-page-title{font-size:24pt;margin:0 0 .4cm;color:black}
+  .recipe-page .recipe-meta{display:grid;grid-template-columns:repeat(4,1fr);gap:.3cm;padding:.4cm 0;border-block:1px solid #999}
+  .recipe-page .recipe-meta strong{color:black;font-size:9pt}.recipe-page .recipe-meta span{font-size:10pt}
+  .recipe-page .estimate,.recipe-page .recipe-note{margin:.4cm 0;padding:0;color:black;font-size:10pt}
+  .recipe-page .recipe-body{display:block;padding:0}.recipe-page .recipe-body h2{font-size:16pt;margin:.5cm 0 .2cm;break-after:avoid}
+  .recipe-page .recipe-body ul,.recipe-page .recipe-body ol{margin:.2cm 0;padding-left:.6cm}.recipe-page .recipe-body li{font-size:11pt;margin-bottom:.15cm;break-inside:avoid}.recipe-page .recipe-body li::marker{color:black}
+}

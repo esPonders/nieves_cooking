@@ -1,16 +1,27 @@
 # Gachas de pitos
 
+## Datos
+
+- Descripción: Harina de almortas, pimentón y una sartén para compartir.
+- Comensales: 4
+- Preparación: 10 min
+- Cocción: 20–30 min aproximadamente
+- Remojo: No necesita
+- Imagen: https://imag.bonviveur.es/articulos/gachas-manchegas.jpg
+- Fuente de la imagen: https://www.bonviveur.es/gastroteca/las-gachas-logotipo-de-la-mancha
+- Nota: El agua es una cantidad inicial orientativa: ajústala a la textura ligeramente cremosa que se busca. El consumo de almortas debe ser esporádico, según la AESAN.
+
 ## Ingredientes
 
-- Ajos
-- Guindillas (opcional)
-- Chorizos
-- Torreznos
-- Aceite de oliva
-- Sal
-- Harina de almortas
-- Pimentón de la Vera
-- Agua
+- 4 dientes de ajo
+- 1 guindilla (opcional)
+- 2 chorizos
+- 200 g de torreznos
+- 4 cucharadas de aceite de oliva
+- Sal al gusto
+- 100 g de harina de almortas
+- 1 cucharadita de pimentón de la Vera
+- 500–600 ml de agua, aproximadamente
 
 ## Preparación
 

@@ -1,19 +1,30 @@
 # Lentejas
 
+## Datos
+
+- Descripción: Con su majao, jamón y morcilla añadida al final.
+- Comensales: 4
+- Preparación: 15 min
+- Cocción: 1 h 15 min–1 h 45 min en olla convencional
+- Remojo: Según la variedad de lenteja
+- Imagen: https://static.independent.co.uk/s3fs-public/thumbnails/image/2010/02/17/18/322985.jpg?width=1200
+- Fuente de la imagen: https://www.independent.co.uk/life-style/food-and-drink/recipes/lentils-with-morcilla-1902593.html
+- Nota: La cocción incluye aproximadamente 30 minutos para el hueso; el tiempo restante depende de la variedad y la olla. Añade la morcilla cinco minutos antes del final.
+
 ## Ingredientes
 
-- Lentejas
-- Hueso de jamón
-- Jamón serrano
-- Morcilla
-- Tomate
-- Laurel
-- Cebolla
-- Pimiento morrón
-- Perejil
-- Azafrán
-- Ajo
-- Sal
+- 320 g de lentejas secas
+- 1 hueso de jamón
+- 100 g de jamón serrano
+- 1 morcilla
+- 1 tomate
+- 1 hoja de laurel
+- 1 cebolla
+- 1 pimiento morrón
+- Unas ramas de perejil
+- Unas hebras de azafrán
+- 2 dientes de ajo
+- Sal al gusto
 
 ## Preparación
 
